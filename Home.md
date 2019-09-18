@@ -1,8 +1,9 @@
 Welcome to the GaNCH wiki!
 
 * [Background](https://github.com/clifflandis/GaNCH/wiki/Background/)
-* [Application](https://github.com/clifflandis/GaNCH/wiki/Application/)
+* [Grant Application](https://github.com/clifflandis/GaNCH/wiki/Application/)
 * [Setup](https://github.com/clifflandis/GaNCH/wiki/Setup/)
+    * [Project Partners](https://github.com/clifflandis/GaNCH/wiki/Project_Partners/)
     * [Data Sources](https://github.com/clifflandis/GaNCH/wiki/Data_Sources/)
 * [Compile](https://github.com/clifflandis/GaNCH/wiki/Compile/)
 * [Update](https://github.com/clifflandis/GaNCH/wiki/Update/)
